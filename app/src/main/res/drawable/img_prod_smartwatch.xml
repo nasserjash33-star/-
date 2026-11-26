@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+    <!-- Subtle shadow -->
+    <path android:pathData="M150,262 m-64,0 a64,10 0 1,0 128,0 a64,10 0 1,0 -128,0" android:fillColor="#1A1E1B4B" />
+    <!-- Watch Straps -->
+    <path android:pathData="M112,34 L188,34 L182,88 L118,88 Z" android:fillColor="#FF1F2430" />
+    <path android:pathData="M118,212 L182,212 L188,262 L112,262 Z" android:fillColor="#FF1F2430" />
+    <!-- Side Crown -->
+    <path android:pathData="M214,126 L224,126 L224,154 L214,154 Z" android:fillColor="#FF3B4254" />
+    <!-- Smartwatch Rounded Square Case -->
+    <path android:pathData="M108,82 L192,82 Q216,82 216,106 L216,194 Q216,218 192,218 L108,218 Q84,218 84,194 L84,106 Q84,82 108,82 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="84" android:startY="82" android:endX="216" android:endY="218" android:type="linear">
+                <item android:color="#FF2D3343" android:offset="0.0" />
+                <item android:color="#FF12151E" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Glossy Screen -->
+    <path android:pathData="M112,92 L188,92 Q204,92 204,108 L204,192 Q204,208 188,208 L112,208 Q96,208 96,192 L96,108 Q96,92 112,92 Z" android:fillColor="#FF0A0D14" />
+    <!-- Glowing Activity Rings & Time Indicators -->
+    <path android:pathData="M150,150 m-32,0 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0" android:fillColor="#00000000" android:strokeWidth="6" android:strokeColor="#FF22D3EE" />
+    <path android:pathData="M150,150 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0" android:fillColor="#00000000" android:strokeWidth="6" android:strokeColor="#FF6B21E8" />
+    <path android:pathData="M150,150 L150,126 M150,150 L168,150" android:strokeWidth="4" android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" />
+    <path android:pathData="M150,150 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" android:fillColor="#FFE51923" />
+</vector>

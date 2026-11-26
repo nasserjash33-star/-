@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <path android:pathData="M120,214 m-50,0 a50,8 0 1,0 100,0 a50,8 0 1,0 -100,0" android:fillColor="#181E3A8A" />
+    <!-- Polo Shirt Body & Sleeves -->
+    <path android:pathData="M90,44 L54,58 L32,102 L60,116 L72,94 L72,202 L168,202 L168,94 L180,116 L208,102 L186,58 L150,44 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="50" android:startY="44" android:endX="190" android:endY="202" android:type="linear">
+                <item android:color="#FF3B82F6" android:offset="0.0" />
+                <item android:color="#FF2563EB" android:offset="0.55" />
+                <item android:color="#FF1D4ED8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Collar & Placket -->
+    <path android:pathData="M90,44 L120,64 L150,44 L142,38 L120,48 L98,38 Z" android:fillColor="#FF1E40AF" />
+    <path android:pathData="M115,62 L125,62 L125,94 L115,94 Z" android:fillColor="#FF1E3A8A" />
+    <path android:pathData="M120,70 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 M120,83 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0"
+        android:fillColor="#FFFFFFFF" />
+</vector>

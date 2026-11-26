@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="260dp"
+    android:viewportWidth="320"
+    android:viewportHeight="260">
+    <!-- Soft radial shadow underneath cart -->
+    <path android:pathData="M50,235 a110,12 0 1,0 220,0 a110,12 0 1,0 -220,0" android:fillColor="#441E074B" />
+
+    <!-- Colorful Shopping Bags inside the cart (Red, Cyan, Gold, Orange, Royal Blue) -->
+    <!-- Back Teal Bag -->
+    <path android:pathData="M180,38 L244,44 L236,144 L172,138 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="38" android:endX="236" android:endY="144" android:type="linear">
+                <item android:color="#FF29D3E6" android:offset="0.0" />
+                <item android:color="#FF00A7C7" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M200,40 C200,22 224,22 224,42" android:fillColor="#00000000" android:strokeWidth="3.5" android:strokeColor="#FF9FF2FC" android:strokeLineCap="round" />
+
+    <!-- Tall Coral-Red Bag -->
+    <path android:pathData="M116,28 L174,30 L168,144 L110,142 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="116" android:startY="28" android:endX="168" android:endY="144" android:type="linear">
+                <item android:color="#FFFF4B4B" android:offset="0.0" />
+                <item android:color="#FFD61828" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M134,29 C134,12 156,12 156,29" android:fillColor="#00000000" android:strokeWidth="3.5" android:strokeColor="#FFFFC4C4" android:strokeLineCap="round" />
+
+    <!-- Vibrant Orange-Gold Bag -->
+    <path android:pathData="M150,48 L212,50 L204,148 L142,146 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="150" android:startY="48" android:endX="204" android:endY="148" android:type="linear">
+                <item android:color="#FFFFB81C" android:offset="0.0" />
+                <item android:color="#FFFF6D00" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M168,49 C168,32 194,32 194,50" android:fillColor="#00000000" android:strokeWidth="3.5" android:strokeColor="#FFFFE7A3" android:strokeLineCap="round" />
+
+    <!-- Front Royal Blue Bag -->
+    <path android:pathData="M78,56 L134,52 L140,148 L86,152 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="78" android:startY="56" android:endX="140" android:endY="148" android:type="linear">
+                <item android:color="#FF2979FF" android:offset="0.0" />
+                <item android:color="#FF0D47A1" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M95,54 C95,38 117,37 117,53" android:fillColor="#00000000" android:strokeWidth="3.5" android:strokeColor="#FFBBDEFB" android:strokeLineCap="round" />
+
+    <!-- Metallic Chrome Shopping Cart Basket & Frame -->
+    <path android:pathData="M24,62 L52,62 L78,168 L244,168 L266,94 L62,94"
+        android:fillColor="#00000000"
+        android:strokeWidth="7"
+        android:strokeColor="#FFE2E8F0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Red/Dark handle grip -->
+    <path android:pathData="M18,62 L44,62"
+        android:fillColor="#00000000"
+        android:strokeWidth="9"
+        android:strokeColor="#FF23105B"
+        android:strokeLineCap="round" />
+    <!-- Cart wire grid lines -->
+    <path android:pathData="M68,118 L258,118 M73,143 L251,143 M108,94 L116,168 M148,94 L152,168 M188,94 L188,168 M226,94 L218,168"
+        android:fillColor="#00000000"
+        android:strokeWidth="3.2"
+        android:strokeColor="#CCFFFFFF" />
+    <!-- Lower support frame -->
+    <path android:pathData="M78,168 L70,196 L246,196"
+        android:fillColor="#00000000"
+        android:strokeWidth="6.5"
+        android:strokeColor="#FFCBD5E1"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Cart Wheels -->
+    <path android:pathData="M94,214 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 M228,214 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0"
+        android:fillColor="#FF1E293B" android:strokeWidth="4" android:strokeColor="#FFE2E8F0" />
+    <path android:pathData="M94,214 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M228,214 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#FFFFFFFF" />
+</vector>

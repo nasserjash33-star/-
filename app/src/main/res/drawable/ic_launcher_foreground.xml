@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White shopping bag handle matching the JASH.COM smiling bag logo -->
+    <path
+        android:pathData="M43,41 C43,27 65,27 65,41"
+        android:fillColor="#00000000"
+        android:strokeWidth="4.6"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Crisp white smiling shopping bag silhouette -->
+    <path
+        android:pathData="M31,41 L77,41 L80,73 Q80,79 74,79 L34,79 Q28,79 28,73 Z"
+        android:fillColor="#FFFFFFFF" />
+
+    <!-- Purple eyes & smiling curve matching JASH.COM logo in screenshot -->
+    <path
+        android:pathData="M43,52 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0 M65,52 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0"
+        android:fillColor="#FF5112B8" />
+    <path
+        android:pathData="M41,59 Q54,71 67,59"
+        android:fillColor="#00000000"
+        android:strokeWidth="4.2"
+        android:strokeColor="#FF5112B8"
+        android:strokeLineCap="round" />
+</vector>

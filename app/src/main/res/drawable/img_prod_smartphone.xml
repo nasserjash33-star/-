@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+    <path android:pathData="M150,266 m-64,0 a64,10 0 1,0 128,0 a64,10 0 1,0 -128,0" android:fillColor="#1A1E1B4B" />
+    <!-- Back Phone Body -->
+    <path android:pathData="M94,38 L184,38 Q200,38 200,54 L200,238 Q200,254 184,254 L94,254 Q78,254 78,238 L78,54 Q78,38 94,38 Z"
+        android:fillColor="#FF1B2030" android:strokeWidth="2" android:strokeColor="#FF3E455C" />
+    <!-- Camera Bump -->
+    <path android:pathData="M90,50 L132,50 Q140,50 140,58 L140,100 Q140,108 132,108 L90,108 Q82,108 82,100 L82,58 Q82,50 90,50 Z"
+        android:fillColor="#FF0E121C" />
+    <path android:pathData="M97,65 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M125,65 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M97,93 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"
+        android:fillColor="#FF253252" android:strokeWidth="1.5" android:strokeColor="#FF64748B" />
+    <!-- Front Glowing Screen Phone -->
+    <path android:pathData="M126,48 L212,48 Q226,48 226,62 L226,242 Q226,256 212,256 L126,256 Q112,256 112,242 L112,62 Q112,48 126,48 Z"
+        android:fillColor="#FF0F172A" android:strokeWidth="2.5" android:strokeColor="#FF475569" />
+    <path android:pathData="M128,55 L210,55 Q219,55 219,64 L219,240 Q219,249 210,249 L128,249 Q119,249 119,240 L119,64 Q119,55 128,55 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="119" android:startY="55" android:endX="219" android:endY="249" android:type="linear">
+                <item android:color="#FF7C3AED" android:offset="0.0" />
+                <item android:color="#FF2563EB" android:offset="0.5" />
+                <item android:color="#FF0F172A" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M169,62 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" android:fillColor="#FF0F172A" />
+</vector>

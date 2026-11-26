@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <path android:pathData="M120,210 m-72,0 a72,10 0 1,0 144,0 a72,10 0 1,0 -144,0" android:fillColor="#1A881337" />
+    <!-- Serum Bottle (Left) -->
+    <path android:pathData="M42,102 L82,102 L82,196 L42,196 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="42" android:startY="102" android:endX="82" android:endY="196" android:type="linear">
+                <item android:color="#FFFDA4AF" android:offset="0.0" />
+                <item android:color="#FFFB7185" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M50,76 L74,76 L74,102 L50,102 Z" android:fillColor="#FF1E1B2E" />
+    <!-- Tall Sleek Bottle (Center) -->
+    <path android:pathData="M96,80 L142,80 L142,198 L96,198 Z" android:fillColor="#FF1F1A2E" />
+    <path android:pathData="M96,48 L142,48 L142,80 L96,80 Z" android:fillColor="#FFF472B6" />
+    <path android:pathData="M104,114 L134,114 L134,162 L104,162 Z" android:fillColor="#FFFCE7F3" />
+    <!-- Lipstick Tube (Right) -->
+    <path android:pathData="M162,130 L194,130 L194,198 L162,198 Z" android:fillColor="#FF1E1B2E" />
+    <path android:pathData="M166,104 L190,104 L190,130 L166,130 Z" android:fillColor="#FFF9A8D4" />
+    <path android:pathData="M169,80 L187,70 L187,104 L169,104 Z" android:fillColor="#FFE11D48" />
+</vector>

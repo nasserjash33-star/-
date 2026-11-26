@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <!-- Shadow -->
+    <path android:pathData="M120,214 m-56,0 a56,9 0 1,0 112,0 a56,9 0 1,0 -112,0" android:fillColor="#1A1E1B4B" />
+    <!-- Headband Arc -->
+    <path android:pathData="M56,128 C56,42 184,42 184,128"
+        android:fillColor="#00000000" android:strokeWidth="18" android:strokeColor="#FF1E222D" android:strokeLineCap="round" />
+    <path android:pathData="M62,118 C62,48 178,48 178,118"
+        android:fillColor="#00000000" android:strokeWidth="6" android:strokeColor="#FF4B5563" android:strokeLineCap="round" />
+    <!-- Left Ear Cup -->
+    <path android:pathData="M48,120 L74,120 Q84,120 84,132 L84,174 Q84,188 70,188 L56,188 Q42,188 42,170 L42,136 Q42,120 48,120 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="42" android:startY="120" android:endX="84" android:endY="188" android:type="linear">
+                <item android:color="#FF374151" android:offset="0.0" />
+                <item android:color="#FF111827" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Right Ear Cup -->
+    <path android:pathData="M166,120 L192,120 Q198,120 198,136 L198,170 Q198,188 184,188 L170,188 Q156,188 156,174 L156,132 Q156,120 166,120 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="156" android:startY="120" android:endX="198" android:endY="188" android:type="linear">
+                <item android:color="#FF374151" android:offset="0.0" />
+                <item android:color="#FF111827" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner Cushions -->
+    <path android:pathData="M74,124 L84,124 L84,182 L74,182 Z M156,124 L166,124 L166,182 L156,182 Z" android:fillColor="#FF2D3342" />
+</vector>

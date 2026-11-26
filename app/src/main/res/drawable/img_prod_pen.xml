@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="300dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    <path android:pathData="M0,0h400v300h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="0" android:startY="0" android:endX="400" android:endY="300" android:type="linear">
+                <item android:color="#FFF5F8FF" android:offset="0.0" />
+                <item android:color="#FFE6EEFA" android:offset="0.55" />
+                <item android:color="#FFD1DFF4" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M200,150 m-140,0 a140,140 0 1,0 280,0 a140,140 0 1,0 -280,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:centerX="200" android:centerY="150" android:gradientRadius="140" android:type="radial">
+                <item android:color="#241549C6" android:offset="0.0" />
+                <item android:color="#16C81E32" android:offset="0.55" />
+                <item android:color="#00000000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Luxury Royal Blue & Obsidian Executive Pen -->
+    <path android:pathData="M110,218 L256,72 L274,90 L128,236 Z" android:strokeWidth="1.2" android:strokeColor="#FF0A0E17">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="110" android:startY="218" android:endX="274" android:endY="90" android:type="linear">
+                <item android:color="#FF1E5EFF" android:offset="0.0" />
+                <item android:color="#FF1549C6" android:offset="0.45" />
+                <item android:color="#FF0A2463" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M168,160 L186,178 L192,172 L174,154 Z M234,94 L252,112 L258,106 L240,88 Z" android:fillColor="#FFC81E32" />
+    <path android:pathData="M262,82 L212,132" android:strokeWidth="4.5" android:strokeColor="#FF0A0E17" android:strokeLineCap="round" />
+    <path android:pathData="M110,218 L128,236 L94,252 Z" android:fillColor="#FF0A0E17" />
+    <path android:pathData="M94,252 L118,228" android:strokeWidth="1.4" android:strokeColor="#FFFFFFFF" />
+</vector>

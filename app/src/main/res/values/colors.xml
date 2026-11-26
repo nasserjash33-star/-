@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lavender_canvas">#FFF6F4FC</color>
+    <color name="pure_white">#FFFFFFFF</color>
+    <color name="jash_purple">#FF5112B8</color>
+    <color name="jash_indigo_dark">#FF23105B</color>
+    <color name="jash_gold">#FFFFD21F</color>
+    <color name="jash_red">#FFE51923</color>
+    <color name="black">#FF1A1238</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

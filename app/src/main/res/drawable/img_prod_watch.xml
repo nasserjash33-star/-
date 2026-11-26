@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="300dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    <!-- Cool Sapphire-Ice & Slate studio backdrop -->
+    <path android:pathData="M0,0h400v300h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="0" android:startY="0" android:endX="400" android:endY="300" android:type="linear">
+                <item android:color="#FFF5F8FF" android:offset="0.0" />
+                <item android:color="#FFE6EEFA" android:offset="0.55" />
+                <item android:color="#FFD1DFF4" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M200,150 m-140,0 a140,140 0 1,0 280,0 a140,140 0 1,0 -280,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:centerX="200" android:centerY="148" android:gradientRadius="140" android:type="radial">
+                <item android:color="#241549C6" android:offset="0.0" />
+                <item android:color="#120A0E17" android:offset="0.6" />
+                <item android:color="#00000000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M118,252 a82,11 0 1,0 164,0 a82,11 0 1,0 -164,0" android:fillColor="#260A0E17" />
+    <!-- Obsidian Black stitched leather straps -->
+    <path android:pathData="M166,30 L234,30 L230,96 L170,96 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="166" android:startY="30" android:endX="234" android:endY="96" android:type="linear">
+                <item android:color="#FF1E293B" android:offset="0.0" />
+                <item android:color="#FF0F172A" android:offset="0.55" />
+                <item android:color="#FF060911" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M170,204 L230,204 L234,268 L166,268 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="166" android:startY="204" android:endX="234" android:endY="268" android:type="linear">
+                <item android:color="#FF1E293B" android:offset="0.0" />
+                <item android:color="#FF0F172A" android:offset="0.6" />
+                <item android:color="#FF060911" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M174,38 L174,88 M226,38 L226,88 M174,212 L174,260 M226,212 L226,260"
+        android:strokeWidth="1.3" android:strokeColor="#AA3B82F6" />
+    <!-- Brushed steel & obsidian bezel -->
+    <path android:pathData="M200,150 m-72,0 a72,72 0 1,0 144,0 a72,72 0 1,0 -144,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="130" android:startY="80" android:endX="270" android:endY="220" android:type="linear">
+                <item android:color="#FFFFFFFF" android:offset="0.0" />
+                <item android:color="#FFCBD5E1" android:offset="0.45" />
+                <item android:color="#FF334155" android:offset="0.85" />
+                <item android:color="#FFE2E8F0" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Luxury Royal Blue Dial -->
+    <path android:pathData="M200,150 m-58,0 a58,58 0 1,0 116,0 a58,58 0 1,0 -116,0"
+        android:fillColor="#FF1549C6" android:strokeWidth="2.2" android:strokeColor="#FF0A0E17" />
+    <!-- Sub-dials -->
+    <path android:pathData="M174,150 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 M226,150 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 M200,176 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"
+        android:fillColor="#FF0A2463" android:strokeWidth="1" android:strokeColor="#99FFFFFF" />
+    <path android:pathData="M200,99 L200,108 M200,192 L200,201 M149,150 L158,150 M242,150 L251,150"
+        android:strokeWidth="2.5" android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" />
+    <path android:pathData="M200,150 L226,124" android:strokeWidth="2.6" android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" />
+    <path android:pathData="M200,150 L178,136" android:strokeWidth="3.2" android:strokeColor="#FFE2E8F0" android:strokeLineCap="round" />
+    <!-- Crimson Red chronograph second hand -->
+    <path android:pathData="M200,150 L200,104" android:strokeWidth="1.8" android:strokeColor="#FFE11D48" android:strokeLineCap="round" />
+    <path android:pathData="M200,150 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#FFFFFFFF" />
+</vector>

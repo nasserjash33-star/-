@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <path android:pathData="M120,214 m-50,0 a50,8 0 1,0 100,0 a50,8 0 1,0 -100,0" android:fillColor="#1A451A03" />
+    <!-- Ears -->
+    <path android:pathData="M80,58 m-18,0 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M160,58 m-18,0 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0" android:fillColor="#FFA1623B" />
+    <path android:pathData="M80,58 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 M160,58 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" android:fillColor="#FFF3C6A5" />
+    <!-- Body -->
+    <path android:pathData="M120,162 m-42,0 a42,46 0 1,0 84,0 a42,46 0 1,0 -84,0" android:fillColor="#FFA1623B" />
+    <path android:pathData="M120,164 m-24,0 a24,28 0 1,0 48,0 a24,28 0 1,0 -48,0" android:fillColor="#FFF3C6A5" />
+    <!-- Arms & Legs -->
+    <path android:pathData="M74,146 m-16,0 a16,22 0 1,0 32,0 a16,22 0 1,0 -32,0 M166,146 m-16,0 a16,22 0 1,0 32,0 a16,22 0 1,0 -32,0" android:fillColor="#FF8B512E" />
+    <path android:pathData="M88,196 m-18,0 a18,16 0 1,0 36,0 a18,16 0 1,0 -36,0 M152,196 m-18,0 a18,16 0 1,0 36,0 a18,16 0 1,0 -36,0" android:fillColor="#FF8B512E" />
+    <!-- Head & Snout -->
+    <path android:pathData="M120,86 m-40,0 a40,36 0 1,0 80,0 a40,36 0 1,0 -80,0" android:fillColor="#FFB47147" />
+    <path android:pathData="M120,96 m-18,0 a18,14 0 1,0 36,0 a18,14 0 1,0 -36,0" android:fillColor="#FFF3C6A5" />
+    <path android:pathData="M104,78 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 M136,78 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" android:fillColor="#FF1F1610" />
+    <path android:pathData="M120,90 m-6,0 a6,4.5 0 1,0 12,0 a6,4.5 0 1,0 -12,0" android:fillColor="#FF3D2314" />
+    <!-- Bowtie -->
+    <path android:pathData="M102,120 L120,128 L102,136 Z M138,120 L120,128 L138,136 Z" android:fillColor="#FF5112B8" />
+</vector>

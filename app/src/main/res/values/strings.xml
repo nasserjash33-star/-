@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">JASH.COM</string>
+    <string name="brand_name_ar">متجر جياش</string>
+    <string name="brand_tagline">كل ما تحتاجه في مكان واحد</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_cart">السلة</string>
+    <string name="hero_badge">الهوية اليمنية العصرية</string>
+    <string name="hero_title">كل ما تحتاجه في مكان واحد</string>
+    <string name="hero_subtitle">متجر جياش JASH.COM يجمع لك أفضل المنتجات المختارة من الساعات والعطور والحقائب والإكسسوارات بجودة مضمونة وتوصيل سريع.</string>
+    <string name="hero_cta">تسوّق العروض الآن</string>
+    <string name="section_offers">عروض متجر جياش</string>
+    <string name="section_bestsellers">الأكثر مبيعاً</string>
+    <string name="section_catalog">تشكيلة المتجر</string>
+    <string name="currency_sar">ر.س</string>
+    <string name="add_to_cart">أضف للسلة</string>
+    <string name="added_to_cart">تمت الإضافة إلى السلة</string>
+    <string name="view_cart">عرض السلة</string>
+    <string name="search_hint">ابحث عن ساعة، عطر، حقيبة...</string>
+    <string name="checkout_title">إتمام الطلب</string>
+    <string name="orders_title">طلباتي</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+    <!-- Ground shadow -->
+    <path android:pathData="M150,256 m-76,0 a76,12 0 1,0 152,0 a76,12 0 1,0 -152,0" android:fillColor="#1A1E1B4B" />
+    <!-- Open Charging Case Lid -->
+    <path android:pathData="M82,118 L82,76 Q82,42 150,42 Q218,42 218,76 L218,118 Z"
+        android:strokeWidth="2" android:strokeColor="#FFD9DDE8">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="82" android:startY="42" android:endX="218" android:endY="118" android:type="linear">
+                <item android:color="#FFFFFFFF" android:offset="0.0" />
+                <item android:color="#FFEDEFF5" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner lid recess -->
+    <path android:pathData="M94,114 L94,82 Q94,56 150,56 Q206,56 206,82 L206,114 Z" android:fillColor="#FFE2E6F0" />
+    <!-- Left & Right Earbuds nestled cleanly inside -->
+    <path android:pathData="M108,82 Q122,74 134,88 Q138,104 126,114 L122,150 L110,150 L112,110 Q100,98 108,82 Z"
+        android:fillColor="#FFFFFFFF" android:strokeWidth="1.5" android:strokeColor="#FFD0D6E4" />
+    <path android:pathData="M192,82 Q178,74 166,88 Q162,104 174,114 L178,150 L190,150 L188,110 Q200,98 192,82 Z"
+        android:fillColor="#FFFFFFFF" android:strokeWidth="1.5" android:strokeColor="#FFD0D6E4" />
+    <path android:pathData="M116,90 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M184,90 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"
+        android:fillColor="#FF334155" />
+
+    <!-- Charging Case Lower Body -->
+    <path android:pathData="M78,118 L222,118 L222,206 Q222,246 150,246 Q78,246 78,206 Z"
+        android:strokeWidth="2" android:strokeColor="#FFD4D8E6">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="78" android:startY="118" android:endX="222" android:endY="246" android:type="linear">
+                <item android:color="#FFFFFFFF" android:offset="0.0" />
+                <item android:color="#FFF3F5FA" android:offset="0.65" />
+                <item android:color="#FFE1E6F2" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Front thumb notch & green status LED -->
+    <path android:pathData="M130,118 L170,118 Q166,127 150,127 Q134,127 130,118 Z" android:fillColor="#FFD4DAE8" />
+    <path android:pathData="M150,154 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" android:fillColor="#FF229A45" />
+</vector>

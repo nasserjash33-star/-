@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="300dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    <path android:pathData="M0,0h400v300h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="0" android:startY="0" android:endX="400" android:endY="300" android:type="linear">
+                <item android:color="#FFF5F8FF" android:offset="0.0" />
+                <item android:color="#FFE6EEFA" android:offset="0.55" />
+                <item android:color="#FFD1DFF4" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M200,150 m-140,0 a140,140 0 1,0 280,0 a140,140 0 1,0 -280,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:centerX="200" android:centerY="145" android:gradientRadius="140" android:type="radial">
+                <item android:color="#2A1549C6" android:offset="0.0" />
+                <item android:color="#16C81E32" android:offset="0.5" />
+                <item android:color="#00000000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M110,235 a90,14 0 1,0 180,0 a90,14 0 1,0 -180,0" android:fillColor="#240A0E17" />
+    <!-- Sculpted Silver & Obsidian Black Cuff Bracelet -->
+    <path android:pathData="M116,154 C116,90 250,90 250,154 C250,196 205,212 162,202"
+        android:fillColor="#00000000" android:strokeWidth="20" android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:startX="116" android:startY="100" android:endX="250" android:endY="202" android:type="linear">
+                <item android:color="#FFFFFFFF" android:offset="0.0" />
+                <item android:color="#FF94A3B8" android:offset="0.35" />
+                <item android:color="#FF1E293B" android:offset="0.7" />
+                <item android:color="#FF0A0E17" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M124,152 C124,99 242,99 242,152"
+        android:fillColor="#00000000" android:strokeWidth="2.5" android:strokeColor="#AAFFFFFF" />
+    <!-- Sapphire Blue & Crimson Red Stone Ring -->
+    <path android:pathData="M242,196 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0"
+        android:fillColor="#00000000" android:strokeWidth="12" android:strokeColor="#FF0F172A" />
+    <path android:pathData="M226,154 L258,154 L264,174 L220,174 Z" android:fillColor="#FF1549C6" />
+    <path android:pathData="M230,158 L254,158 L258,170 L226,170 Z" android:fillColor="#FFC81E32" />
+</vector>

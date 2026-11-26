@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="300dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    <path android:pathData="M0,0h400v300h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="0" android:startY="0" android:endX="400" android:endY="300" android:type="linear">
+                <item android:color="#FFF5F8FF" android:offset="0.0" />
+                <item android:color="#FFE6EEFA" android:offset="0.55" />
+                <item android:color="#FFD1DFF4" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M200,155 m-140,0 a140,140 0 1,0 280,0 a140,140 0 1,0 -280,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:centerX="200" android:centerY="150" android:gradientRadius="140" android:type="radial">
+                <item android:color="#241549C6" android:offset="0.0" />
+                <item android:color="#14C81E32" android:offset="0.6" />
+                <item android:color="#00000000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M105,252 a95,12 0 1,0 190,0 a95,12 0 1,0 -190,0" android:fillColor="#260A0E17" />
+    <path android:pathData="M158,108 C158,52 242,52 242,108"
+        android:fillColor="#00000000" android:strokeWidth="10" android:strokeColor="#FF0A0E17" android:strokeLineCap="round" />
+    <path android:pathData="M150,102 L166,102 L166,114 L150,114 Z M234,102 L250,102 L250,114 L234,114 Z"
+        android:fillColor="#FFC81E32" />
+    <!-- Obsidian Black & Midnight Blue Leather Handbag -->
+    <path android:pathData="M112,110 L288,110 L300,242 Q300,252 288,252 L112,252 Q100,252 100,242 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="100" android:startY="110" android:endX="300" android:endY="252" android:type="linear">
+                <item android:color="#FF1E293B" android:offset="0.0" />
+                <item android:color="#FF0F172A" android:offset="0.55" />
+                <item android:color="#FF060911" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M112,110 L288,110 L292,184 Q200,204 108,184 Z"
+        android:strokeWidth="1.5" android:strokeColor="#FF3B82F6">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="112" android:startY="110" android:endX="288" android:endY="195" android:type="linear">
+                <item android:color="#FF1E5EFF" android:offset="0.0" />
+                <item android:color="#FF1549C6" android:offset="0.7" />
+                <item android:color="#FF0A2463" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M135,112 L175,188 M175,112 L215,190 M215,112 L255,188 M265,112 L225,188 M225,112 L185,190 M185,112 L145,188"
+        android:strokeWidth="0.9" android:strokeColor="#44FFFFFF" />
+    <!-- Crimson Red & Silver Clasp -->
+    <path android:pathData="M182,174 L218,174 L218,200 L182,200 Z"
+        android:fillColor="#FFC81E32" android:strokeWidth="2" android:strokeColor="#FFFFFFFF" />
+    <path android:pathData="M195,183 L205,183 L205,191 L195,191 Z" android:fillColor="#FFFFFFFF" />
+</vector>

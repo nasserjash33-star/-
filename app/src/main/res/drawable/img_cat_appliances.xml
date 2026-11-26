@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <path android:pathData="M120,210 m-78,0 a78,10 0 1,0 156,0 a78,10 0 1,0 -156,0" android:fillColor="#1A1E1B4B" />
+    <!-- Stainless Steel Cooking Pot (Left) -->
+    <path android:pathData="M28,128 L108,128 L104,196 Q104,202 96,202 L40,202 Q32,202 32,196 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="28" android:startY="128" android:endX="108" android:endY="202" android:type="linear">
+                <item android:color="#FFE2E8F0" android:offset="0.0" />
+                <item android:color="#FF94A3B8" android:offset="0.6" />
+                <item android:color="#FF475569" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Pot Handles & Lid -->
+    <path android:pathData="M20,140 L30,140 L30,152 L20,152 Z M106,140 L116,140 L116,152 L106,152 Z" android:fillColor="#FF1F2937" />
+    <path android:pathData="M26,120 Q68,104 110,120 L110,128 L26,128 Z" android:fillColor="#FFCBD5E1" />
+    <path android:pathData="M60,104 L76,104 L76,112 L60,112 Z" android:fillColor="#FF1F2937" />
+
+    <!-- Modern Kitchen Blender (Right) -->
+    <!-- Base -->
+    <path android:pathData="M132,152 L198,152 L204,202 L126,202 Z" android:fillColor="#FF1E293B" />
+    <path android:pathData="M165,178 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" android:fillColor="#FF94A3B8" />
+    <!-- Glass Pitcher -->
+    <path android:pathData="M134,60 L196,60 L188,152 L142,152 Z" android:fillColor="#CCE0F2FE" android:strokeWidth="2" android:strokeColor="#FF94A3B8" />
+    <!-- Handle -->
+    <path android:pathData="M196,74 L212,74 L212,130 L190,130" android:fillColor="#00000000" android:strokeWidth="6" android:strokeColor="#FF1F2937" android:strokeLineJoin="round" />
+    <!-- Lid -->
+    <path android:pathData="M132,48 L198,48 L196,60 L134,60 Z" android:fillColor="#FF1F2937" />
+</vector>

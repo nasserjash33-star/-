@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <path android:pathData="M120,210 m-64,0 a64,9 0 1,0 128,0 a64,9 0 1,0 -128,0" android:fillColor="#1A1E1B4B" />
+    <!-- Laptop Screen -->
+    <path android:pathData="M46,56 L194,56 Q202,56 202,64 L202,162 L38,162 L38,64 Q38,56 46,56 Z" android:fillColor="#FF1E293B" />
+    <path android:pathData="M48,65 L192,65 L192,152 L48,152 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="48" android:startY="65" android:endX="192" android:endY="152" android:type="linear">
+                <item android:color="#FF3B82F6" android:offset="0.0" />
+                <item android:color="#FF1D4ED8" android:offset="0.6" />
+                <item android:color="#FF0F172A" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Laptop Keyboard Base -->
+    <path android:pathData="M38,162 L202,162 L222,196 L18,196 Z" android:fillColor="#FF94A3B8" />
+    <path android:pathData="M48,168 L192,168 L202,182 L38,182 Z" android:fillColor="#FF334155" />
+    <path android:pathData="M100,186 L140,186 L144,193 L96,193 Z" android:fillColor="#FF64748B" />
+</vector>
